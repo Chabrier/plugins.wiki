@@ -1,3 +1,3 @@
-# Package Dependencies
+# Package Dependencies (Ubuntu 14.04.2)
 ## Plot
-* libqwt5-qt4-dev
+* libqwt-dev
